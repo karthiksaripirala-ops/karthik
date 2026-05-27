@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog | Stackly Finance</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- 
+     PAGE: BLOG
+ -->
+<div id="pg-blog" class="page">
+<div class="ann-bar"><strong>Important:</strong> Calls from Stackly Finance beginning with <strong>1800-STACK</strong> are official.</div>
+<nav class="navbar">
+  <div class="logo" onclick="go('home')">
+    <div class="logo-badge">S</div>
+    <div class="logo-name">Stackly<em>.</em></div>
+  </div>
+  <button class="hamburger" id="ham" onclick="toggleMenu()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="business.html">Business</a></li>
+    <li><a href="accounting.html">Accounting</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-ctas">
+    <button class="btn-ghost" onclick="go('login')">Login</button>
+    <button class="btn-cta" onclick="go('signup')">Open Account</button>
+  </div>
+</nav>
+<div class="page-hero"><div class="ph"><div class="bc"><a href="index.html">Home</a> > Blog</div><h1>Financial <i>Insights</i></h1><p>Expert tips, compliance guides, and investment strategies - written by our team of CAs and financial advisors.</p></div></div>
+<section class="sec" style="background:var(--cream)">
+  <!-- Featured -->
+  <div style="background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--gray-light);display:grid;grid-template-columns:1.2fr 1fr;margin-bottom:44px">
+    <img src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?w=720&q=68&fm=webp&fit=crop" alt="Featured" style="width:100%;height:280px;object-fit:cover;display:block">
+    <div style="padding:32px;display:flex;flex-direction:column;justify-content:center;gap:10px">
+      <span class="btag">Tax Planning</span>
+      <h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--navy);line-height:1.28">10 Smart Tax Saving Strategies for FY 2025-26</h2>
+      <p style="color:var(--gray);font-size:.82rem;line-height:1.66">From Section 80C deductions to NPS contributions, ELSS investments, and HRA claims - our CA experts break down every legal method to reduce your tax burden. Save up to Rs. 2.5 lakh in taxes annually.</p>
+      <div class="bmeta"><span>May 12, 2025 - 5 min read - CA Meera Joshi</span></div>
+      <a class="bsm-gold" style="width:fit-content;margin-top:6px;display:inline-block;text-decoration:none;text-align:center" href="404.html">Read Article -></a>
+    </div>
+  </div>
+  <div class="bwrap">
+    <div class="blist">
+      <div class="sec-eye">Latest Articles</div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&q=68&fm=webp&fit=crop" alt="GST">
+        <div class="babody"><span class="btag">GST</span><h3>New GST Changes in 2025: What Every Business Must Know</h3><p>A guide to the latest amendments, e-invoicing thresholds, QRMP scheme updates, and compliance deadlines.</p><div class="bmeta"><span>Apr 28, 2025 - 7 min - CA Arjun Nair</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=400&q=68&fm=webp&fit=crop" alt="SIP">
+        <div class="babody"><span class="btag">Investment</span><h3>SIP vs Lump Sum: Which Strategy Wins in a Volatile Market?</h3><p>Comparing systematic investment plans against one-time investments with real data from Indian mutual funds.</p><div class="bmeta"><span>Apr 10, 2025 - 6 min - Vikram Anand, CFP</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&q=68&fm=webp&fit=crop" alt="Home Loan">
+        <div class="babody"><span class="btag">Loans</span><h3>5 Things to Check Before Taking a Home Loan in 2025</h3><p>Understanding floating vs fixed rates, prepayment penalties, MCLR vs RLLR-linked loans, and true cost of borrowing.</p><div class="bmeta"><span>Mar 22, 2025 - 8 min - CA Priya Nair</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+      <div class="bacard" onclick="toast('Opening article...')">
+        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&q=68&fm=webp&fit=crop" alt="Security">
+        <div class="babody"><span class="btag">Security</span><h3>How to Keep Your Digital Banking Account Safe from Fraud</h3><p>With UPI fraud cases tripling in 2024, here's what you must do right now to secure your banking credentials.</p><div class="bmeta"><span>Mar 5, 2025 - 4 min - Stackly Security Team</span></div><a class="rm" href="404.html">Read Full Article -></a></div>
+      </div>
+    </div>
+    <div class="bsidebar">
+      <div class="bscard"><h4>Browse by Category</h4><a class="bstag" onclick="toast('Filtering by Tax...')">Tax Planning</a><a class="bstag" onclick="toast('Filtering by GST...')">GST</a><a class="bstag" onclick="toast('Filtering by Investment...')">Investment</a><a class="bstag" onclick="toast('Filtering by Loans...')">Loans</a><a class="bstag" onclick="toast('Filtering by Banking...')">Banking</a><a class="bstag" onclick="toast('Filtering by Security...')">Security</a><a class="bstag" onclick="toast('Filtering by Payroll...')">Payroll</a></div>
+      <div class="bscard"><h4>Popular This Month</h4>
+        <div class="bspost"><img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?w=120&q=65&fm=webp&fit=crop" alt=""><div><h6>10 Smart Tax Saving Strategies</h6><span>May 12, 2025</span></div></div>
+        <div class="bspost"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=120&q=65&fm=webp&fit=crop" alt=""><div><h6>New GST Changes in 2025</h6><span>Apr 28, 2025</span></div></div>
+        <div class="bspost"><img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=120&q=65&fm=webp&fit=crop" alt=""><div><h6>SIP vs Lump Sum Strategy</h6><span>Apr 10, 2025</span></div></div>
+      </div>
+      <div class="nbox">
+        <h4>Weekly Finance Tips</h4>
+        <p>Expert insights delivered every Monday morning.</p>
+        <input type="email" id="nlEmail" placeholder="your@email.com">
+        <button onclick="window.location.href='404.html'">Subscribe Free -></button>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <div class="logo" onclick="go('home')">
+        <div class="logo-badge">S</div>
+        <div class="logo-name" style="color:#fff">Stackly<em>.</em></div>
+      </div>
+      <p>Your trusted Finance & Accounting partner for over 50 years. Transparent, reliable, and always working for your prosperity.</p>
+      <div class="cinfo">
+        <span>Phone: 1800 1080 (Toll Free)</span>
+        <span>Email: support@stackly.com</span>
+        <span>Address: Stackly Tower, BKC, Mumbai 400051</span>
+      </div>
+    </div>
+    <div class="fc">
+      <h6>Quick Links</h6>
+      <ul>
+        <li><a href="personal.html">Personal Banking</a></li>
+        <li><a href="business.html">Business Banking</a></li>
+        <li><a href="accounting.html">Tax & Compliance</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Products</h6>
+      <ul>
+        <li><a href="personal.html">Savings Account</a></li>
+        <li><a href="personal.html">Credit Cards</a></li>
+        <li><a href="personal.html">Loans</a></li>
+        <li><a href="personal.html">Fixed Deposits</a></li>
+        <li><a href="404.html">Investments</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h6>Accounting</h6>
+      <ul>
+        <li><a href="accounting.html">ITR Filing</a></li>
+        <li><a href="accounting.html">GST Returns</a></li>
+        <li><a href="accounting.html">Bookkeeping</a></li>
+        <li><a href="accounting.html">Audit Support</a></li>
+        <li><a href="accounting.html">Payroll</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fdiv"></div>
+  <div class="fbot">
+    <span>&copy; 2024 Stackly Finance & Accounting. All rights reserved.</span>
+    <div style="display:flex;gap:18px">
+      <a>Privacy Policy</a>
+      <a>Terms of Service</a>
+      <a>Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+</div>
+
+
+
+<div class="toast" id="toastEl"></div>
+<script src="script.js"></script>
+</body>
+</html>
